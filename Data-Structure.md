@@ -5,6 +5,7 @@ Despite the distinct aroma a herb or spice might have, it will contain many arom
 Because of this nature, the data structure for a food item (herb or spice) would be the following:
 
 * Name (string)
+* > Food Type (foodTypeUid)
 * > Aroma 1 (aromaUid)
 * > > Chemical Compound 1 (chemicalCompoundUid)
 * > > Chemical Compound 2 (chemicalCompoundUid)
@@ -14,6 +15,7 @@ Because of this nature, the data structure for a food item (herb or spice) would
 A real example would be:
 
 * Lemongrass
+* > 001
 * > 001
 * > > 001
 * > > 002
