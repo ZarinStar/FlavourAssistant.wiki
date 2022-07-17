@@ -84,11 +84,34 @@ Not relevant
 
 ## Content
 
-The file was too big to open (3419MB/3.419 GB) in desktop applications, but gigasheet.com can help! Let's wait for it.
+The file was too big to open (3419MB/3.419 GB) in desktop applications, but gigasheet.com can help! However, not relevant.
 
-* TBD
-
-* Might be helpful
+* id
+* source_id
+* source_type
+* food_id
+* orig_food_id
+* orig_food_common_name
+* orig_food_scientific_name
+* orig_food_part
+* orig_source_id
+* orig_source_name
+* orig_content
+* orig_min
+* orig_max
+* orig_unit
+* orig_citation
+* citation
+* citation_type
+* creator_id
+* updater_id
+* created_at
+* updated_at
+* orig_method
+* orig_unit_expression
+* standard_content
+* preparation_type
+* export
 
 ## Enzyme
 
