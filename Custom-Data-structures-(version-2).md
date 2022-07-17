@@ -8,7 +8,7 @@ A structure for a food item (e.g. tomato, basil, cinnamon) will be informed by p
 
 ### Step 1 
 
-Create columns based on the "name" variable (or the "id" variable) from Compound.json in a new csv file.
+Create columns based on the "name" variable (or the "id" variable) from Compound.json in a new csv file. We only care about those that are in the klass of flavonoids.
 
 ### Step 2
 
