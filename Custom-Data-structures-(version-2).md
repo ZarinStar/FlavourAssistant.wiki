@@ -4,7 +4,7 @@ Despite the distinct aroma a herb or spice might have, it will contain many arom
 
 **However, the datasources from foodb.ca has been discovered, and as such, the custom data structures in our json files has evolved.**
 
-A structure for a food item (e.g. tomato, basil, cinnamon) will be informed by processing the Compound.json file and the Food.json file.
+A structure for a food item (e.g. tomato, basil, cinnamon) will be informed by processing the Compound.json file and the Food.json file by a custom python file.
 
 ### Step 1 
 
