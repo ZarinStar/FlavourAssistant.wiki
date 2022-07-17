@@ -6,7 +6,7 @@ Version from website: Pre-release 1.0, April 7 2020
 
 Not relevant (maybe?)
 
-## Compound
+## Compound (*)
 
 Relevant, information about the compounds
 
@@ -27,7 +27,7 @@ Relevant, information about the compounds
 * klass
 * subklass
 
-## CompoundAlternativeParent
+## CompoundAlternativeParent (*)
 
 Not always 1:1 relation to Compound.json
 
@@ -52,7 +52,7 @@ Unsure
 
 Unsure
 
-## CompoundsFlavor
+## CompoundsFlavor (*)
 
 Note, this table links the two json files together: Compound.json and Flavor.json
 
@@ -98,7 +98,7 @@ Not relevant
 
 Not relevant
 
-## Flavor
+## Flavor (*)
 
 Looks like the flavour wheel we know and love (14 aroma types and 70 descriptors).
 
